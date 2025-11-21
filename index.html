@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <h1 id="heading">Tic Tac Toe</h1>
+        <dialog>
+            <form action="#">
+                <label for="name">Enter player name</label>
+                <input type="text" id="name" name="name" required />
+                <button type="submit" formmethod="dialog">Save</button>
+            </form>
+        </dialog>
+
+        <div class="playerDeatail">
+            <div class="firstPlayer">
+
+                <h1>Player1</h1>
+                <button data-player="X">Change Name</button>
+            </div>
+            <div class="secondPlayer">
+                <h1>Player2</h1>
+                <button data-player="O">Change Name</button>
+            </div>
+        </div>
+        <div class="board">
+            <div class="cell" data-cell="0-0"></div>
+            <div class="cell" data-cell="0-1"></div>
+            <div class="cell" data-cell="0-2"></div>
+
+            <div class="cell" data-cell="1-0"></div>
+            <div class="cell" data-cell="1-1"></div>
+            <div class="cell" data-cell="1-2"></div>
+        
+            <div class="cell" data-cell="2-0"></div>
+            <div class="cell" data-cell="2-1"></div>
+            <div class="cell" data-cell="2-2"></div>
+        
+        </div>
+        
+        <h1 class="NextPlayerMove"> Player1 ( X ) Move</h1>
+        <button class="reset">Reset Game</button>
+        
+        
+        
+
+        <script src="script.js"></script>
+    </body>
+</html>
